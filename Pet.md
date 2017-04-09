@@ -1,4 +1,4 @@
-A **pet** is an animal that a [[player]] can choose in the initial stages of the game. During the [[day]]s, it can do a range of actions. There are a range of species of pets.
+A **pet** is an animal that a [[player]] can choose in the initial stages of the game. During the [[days|day]], it can do a range of actions. There are a range of species of pets.
 
 ## Properties
 * Name
