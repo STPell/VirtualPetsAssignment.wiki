@@ -1,1 +1,0 @@
-Items are purchasable from the in game store, and consist of [[Food]] and [[Toys]]. They make up a core game mechanic as they allow the player to feed and exercise their animal.

@@ -1,0 +1,1 @@
+An item is purchasable from the [[store]]. There are two types of item: [[food]] and [[toys]]. They make up a core game mechanic as they allow the player to feed and exercise their animal.
