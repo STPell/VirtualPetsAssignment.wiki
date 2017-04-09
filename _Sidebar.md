@@ -1,4 +1,4 @@
-- Items
+- [[Items]]
     * [[Food]]
     * [[Toys]]
 - [[Pet]]s
