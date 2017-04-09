@@ -1,1 +1,1 @@
-A **cat** is a medium-sized pet. 
+A **cat** is a medium-sized [[pet]]. 
