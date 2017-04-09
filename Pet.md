@@ -1,4 +1,7 @@
-A **pet** is an animal that users choose in the initial stages of the game. During the days, it can do a range of actions. There are a range of species of pets.
+A **pet** is an animal that a [[player]] can choose in the initial stages of the game. During the [[day]]s, it can do a range of actions. There are a range of species of pets.
+
+## Species
+There are six species of pet: three medium and three large. The medium pets are [[cat]], [[dog]], and [[goat]]; the large pets are [[horse]], [[alpaca]], and [[polar bear]]. Large pets are harder to care for than medium pets.
 
 ## Actions
 Pets can:
