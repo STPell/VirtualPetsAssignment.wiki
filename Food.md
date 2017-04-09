@@ -11,4 +11,4 @@ There are currently 11 types of food:
 - [[Seal meat]]
 - [[Wet cat food]]
 - [[Dog roll]]
-- [[Goat nuts ~~testes~~|Goat nuts]]
+- [[Goat nuts]] ~~testes~~|
