@@ -1,4 +1,4 @@
-As [[pet]]s are living creatures they require food to survive. Not feeding your pet will lead to it misbehaving, and in extreme cases dying or running away.
+As [[pet|pets]] are living creatures they require food to survive. Not feeding your pet will lead to it misbehaving, and in extreme cases dying or running away.
 
 ## Types
 There are currently 11 types of food:
