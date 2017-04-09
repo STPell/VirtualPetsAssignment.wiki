@@ -1,5 +1,5 @@
 - [[Items|Item]]
     * [[Food]]
-    * [[Toys]]
+    * [[Toys|Toy]]
 - [[Pets|Pet]]
     * [[Cat]]
