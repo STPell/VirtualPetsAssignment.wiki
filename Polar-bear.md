@@ -1,0 +1,1 @@
+A **polar bear** is a large [[pet]].
