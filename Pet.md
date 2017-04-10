@@ -2,18 +2,18 @@ A **pet** is an animal that a [[player]] can choose in the initial stages of the
 
 ## Properties
 * Name
-* Gender
+* Gender (male or female)
 * Species
-* Sick
 * Mischievousness (from 0 to 100)
 * Happiness (from 0 to 100)
 * Hunger (from 0 to 100)
 * Percent bladder full (from 0 to 100)
-* Weight
-* Revivable
-* Misbehaving
 * Fatigue (from 0 to 100)
 * Playfulness (from 0 to 100)
+* Weight (in kg)
+* Revivable
+* Misbehaving
+* Sick
 
 ## Species
 There are six species of pet: three medium and three large. The medium pets are [[cat]], [[dog]], and [[goat]]; the large pets are [[horse]], [[alpaca]], and [[polar bear]]. Large pets are harder to care for than medium pets.
