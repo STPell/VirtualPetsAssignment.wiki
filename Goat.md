@@ -1,0 +1,1 @@
+A **goat** is a medium-sized [[pet]].
