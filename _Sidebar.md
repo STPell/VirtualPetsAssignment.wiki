@@ -3,3 +3,8 @@
     * [[Toys|Toy]]
 - [[Pets|Pet]]
     * [[Cat]]
+    * [[Dog]]
+    * [[Goat]]
+    * [[Horse]]
+    * [[Alpaca]]
+    * [[Polar bear]]
