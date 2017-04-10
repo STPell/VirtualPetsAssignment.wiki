@@ -1,7 +1,9 @@
-- [[Items|Item]]
+- [[Player]]
+- [[Day]]
+- [[Item]] ([[store]])
     * [[Food]]
-    * [[Toys|Toy]]
-- [[Pets|Pet]]
+    * [[Toy]]
+- [[Pet]]
     * [[Cat]]
     * [[Dog]]
     * [[Goat]]
