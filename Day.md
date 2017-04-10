@@ -1,1 +1,1 @@
-Each day a [[player]] can perform two actions per [[pet]]. At the beginning of each game the players nominate how many days they want to play for. Players take their days in turn before the game advances on to the next day
+A **day** is a unit of time. Each day a [[player]] can perform two actions per [[pet]]. At the beginning of each game the players nominate how many days they want to play for. Players take their days in turn before the game advances on to the next day
