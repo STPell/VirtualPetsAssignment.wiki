@@ -1,0 +1,1 @@
+An **alpaca** is a large [[pet]].
