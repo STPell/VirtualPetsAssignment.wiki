@@ -1,0 +1,1 @@
+The **store** is a place where [[players|player]] can buy [[items|item]].
