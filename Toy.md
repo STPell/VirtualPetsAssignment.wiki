@@ -1,4 +1,4 @@
-A **toy** is an object that [[pets|pet]] can play with. Every time a toy is used it counts as a pet action. When a pet plays with a toy it becomes damaged. Once a toy is too damaged, it becomes unusable and is destroyed.
+A **toy** is an object that [[pets|pet]] can play with. Every time a toy is used it counts as a pet action. When a pet plays with a toy it becomes damaged. Once a toy is too damaged, it becomes unusable and is destroyed. Toys can be purchased from the [[store]].
 
 ## Types
 There are currently 11 types of toys.
