@@ -8,7 +8,7 @@ There are currently 11 types of toys.
 - [[Old shoe]]
 - [[Ice block]]
 - [[Catnip mouse]]
-- [[Water Jug]]
+- [[Water jug]]
 - [[Tyre]]
 - [[Goat standing platform]]
 - [[Jolly ball]]
